@@ -1,0 +1,7 @@
+admin-dashboard/
+├── index.html
+├── assets/
+│   ├── index-DRaKpP4C.css
+│   └── index-wj5whNnp.js
+├── netlify.toml
+└── README.md
